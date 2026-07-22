@@ -1,0 +1,106 @@
+import { Footer } from "@/components/footer";
+import { Header } from "@/components/header";
+import { cn } from "@heroui/theme";
+import { GoogleAnalytics } from "@next/third-parties/google";
+import type { Metadata, Viewport } from "next";
+import { Great_Vibes, Poppins } from "next/font/google";
+import "./globals.css";
+import RootProviders from "./providers";
+
+const poppinsSans = Poppins({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800", "900"],
+  variable: "--font-poppins",
+});
+
+const greatVibes = Great_Vibes({
+  subsets: ["latin"],
+  weight: ["400"],
+  variable: "--font-great-vibes",
+});
+
+export const metadata: Metadata = {
+  metadataBase: new URL("https://afhammk.com"),
+  title: "Afham mk | Portfolio",
+  description:
+    "Portifolio of Afham m.k - Frontend Developer specialized in React, Next.js, TypeScript.",
+  keywords: [
+    "react",
+    "nextjs",
+    "typescript",
+    "javascript",
+    "portfolio",
+    "web developer",
+    "frontend",
+    "backend",
+    "afhammk",
+    "afham",
+  ],
+  authors: [{ name: "Afham m.k", url: "https://afhammk.com" }],
+  creator: "Afham m.k",
+  publisher: "Afham m.k",
+  robots: {
+    index: true,
+    follow: true,
+    nocache: false,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  openGraph: {
+    type: "website",
+    locale: "pt_BR",
+    url: "https://afhammk.com",
+    title: "Afham m.k | Frontend Developer",
+    description:
+      "Portifolio of Afham m.k - Frontend Developer specialized in React, Next.js, TypeScript.",
+    siteName: "Afham m.k Portfolio",
+    images: [
+      {
+        url: "https://www.afhammk.com/images/og.png",
+        width: 1200,
+        height: 630,
+        alt: "Afham m.k - Portfolio",
+      },
+    ],
+  },
+
+  alternates: {
+    canonical: "/",
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#000",
+  width: "device-width",
+  initialScale: 1,
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="pt-br" className="dark">
+      <body
+        className={cn(
+          "antialiased min-h-screen bg-black font-sans px-4",
+          poppinsSans.className,
+          greatVibes.variable,
+        )}
+      >
+        <RootProviders>
+          <Header />
+          {children}
+          <Footer />
+        </RootProviders>
+      </body>
+      <GoogleAnalytics gaId="G-CC4DCPHT6N" />
+    </html>
+  );
+}
