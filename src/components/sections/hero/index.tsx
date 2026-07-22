@@ -13,31 +13,12 @@ export function HeroSection() {
   return (
     <section id="home" className="scroll-mt-50">
       <div className="w-full h-[600px] absolute top-0 left-0 lg:block hidden">
-        {/* <Prism
-                    suspendWhenOffscreen
-                    animationType="rotate"
-                    timeScale={0.5}
-                    height={3}
-                    baseWidth={5.5}
-                    scale={3.6}
-                    hueShift={0}
-                    colorFrequency={1}
-                    noise={0}
-                    glow={1}
-                /> */}
         <DotGridBanner
           dotColor="#383838"
           className="h-[37rem] flex items-center justify-center"
         ></DotGridBanner>
       </div>
       <div className="w-full h-[600px] top-0 left-0 lg:hidden block absolute">
-        {/* <Image
-          className="object-cover w-full h-[75%]"
-          src="/images/bg.png"
-          alt="Hero"
-          width={1000}
-          height={1000}
-        /> */}
         <DotGridBanner
           dotColor="#383838"
           className="h-[37rem] flex items-center justify-center "
@@ -61,13 +42,6 @@ export function HeroSection() {
               direction="top"
               className="sm:text-6xl md:text-7xl text-3xl sm:mb-5 mb-3 text-[#194BFD] font-bold break"
             />
-            {/* <BlurText
-              text="Afham M.K"
-              delay={150}
-              animateBy="words"
-              direction="top"
-              className="sm:text-6xl md:text-7xl text-3xl text-white font-(family-name:--font-great-vibes) font-light tracking-wide"
-            /> */}
           </div>
           <BlurText
             text="Frontend Developer"
@@ -91,7 +65,7 @@ export function HeroSection() {
             <div className="bg-black/50 w-full h-full blur-lg absolute top-0 left-0 z-0" />
           </div>
         </div>
-        <div className="flex items-center justify-center gap-5">
+        <div className="flex flex-col sm:flex-row items-center justify-center  gap-5">
           <Link href="#contacts">
             <Button
               className="text-sm sm:text-base bg-white text-black"

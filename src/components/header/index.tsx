@@ -41,7 +41,7 @@ export function Header() {
   return (
     <Navbar
       position="sticky"
-      className="z-50 inset-0 top-5 flex justify-between items-center bg-white/5 border-2 border-white/10 backdrop-blur-sm rounded-lg max-w-5xl mx-auto sm:mt-10 mt-5"
+      className="z-50 inset-0 top-5 flex justify-between items-center bg-white/5 border-2 border-white/10 backdrop-blur-sm rounded-lg max-w-5xl mx-auto sm:mt-5 mt-5"
       isMenuOpen={isMenuOpen}
       onMenuOpenChange={setIsMenuOpen}
     >
