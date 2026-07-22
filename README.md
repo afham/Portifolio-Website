@@ -1,1 +1,1 @@
-### ↗️ Acesse em: https://afhammk.com
+↗️ Access at: https://afhammk.site
