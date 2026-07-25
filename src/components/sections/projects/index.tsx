@@ -16,11 +16,11 @@ export function ProjectsSection() {
       </Badge>
       <div className="flex items-center gap-4 mt-5">
         <BlurText
-          text="Apps that i've worked on."
+          text="Featured Projects."
           delay={150}
           animateBy="words"
           direction="top"
-          className="sm:text-7xl text-4xl sm:mb-5 mb-3 text-white font-semibold break"
+          className="sm:text-7xl justify-center text-4xl sm:mb-5 mb-3 text-white font-semibold break"
         />
       </div>
 
